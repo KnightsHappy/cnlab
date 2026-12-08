@@ -1,0 +1,37 @@
+#include <iostream>
+using namespace std;
+
+void getwaveform(string s)
+{
+    string first = "v+ =";
+    string middle = "0  =";
+    string last = "v- =";
+
+    for (char c : s)
+    {
+        if (c == '1')
+        {
+            first += "__  ";
+            middle += "  |";
+            last += "  |__";
+        }
+        else
+        {
+            first += "   __";
+            middle += "    |";
+            last += "__|";
+        }
+    }
+    cout << first << endl;
+    cout << middle << endl;
+    cout << last << endl;
+}
+
+int main()
+{
+    string s;
+    cout << "enter the binary sequence: ";
+    cin >> s;
+    getwaveform(s);
+    return 0;
+}

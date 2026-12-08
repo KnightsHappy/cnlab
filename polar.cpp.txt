@@ -1,0 +1,41 @@
+#include<iostream>
+using namespace std;
+
+void get_wave_form(string s){
+    cout<<"+v  =";
+    for(char c : s){
+        if (c == '1')
+        {
+            cout << "|-------|";
+        }
+        else
+        {
+            cout << "|       |";
+        }
+    }
+    cout<<endl;
+    cout<<"0   =";
+    for(char c : s){    
+        cout << "|       |";
+    }
+    cout<<endl;
+    cout<<"-v  =";
+    for(char c : s){
+        if (c == '0')
+        {
+            cout << "|-------|";
+        }
+        else
+        {
+            cout << "|       |";
+        }
+    }
+}
+
+int main(){
+    string s;
+    cout<<"enter the binary sequence: ";
+    cin>>s;
+    get_wave_form(s);
+    return 0;
+}
